@@ -17,8 +17,12 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+
+<img width="766" height="300" alt="Screenshot 2026-12-10 112602" src="https://github.com/user-attachments/assets/79013a20-c066-42b2-9ec7-73fb034bc39b" />
 
 ## Output
 
+<img width="600" height="181" alt="Screenshot 2026-12-10 112607" src="https://github.com/user-attachments/assets/e116fc00-5828-4b56-b007-63297a530236" />
+
 ## Result
+Thus, the Pandas program to create and display a DataFrame with custom index labels was written and executed successfully, and the output was verified.
